@@ -1,1 +1,3 @@
 *.csv
+vector_store/
+__pycache__
